@@ -1,0 +1,6 @@
+{
+  "name": "PARS AI STUDIO",
+  "description": "Tam otomatik sinematik yapay zekâ video üretim, Türkçe seslendirme, FFmpeg montaj, kalite kontrol ve sosyal medya yönetim stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
